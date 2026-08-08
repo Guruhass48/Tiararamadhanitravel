@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Paket Umroh - Samira Travel</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Header Biru Premium -->
+    <div class="page-header">
+        <div class="container">
+            <!-- Tombol Kembali -->
+            <a href="PaketUmroh.html" class="btn-back">
+                <i class="bi bi-arrow-left"></i> Kembali ke Pilihan Paket
+            </a>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Bagian Brosur -->
+        <div class="brochure-showcase">
+            <img id="paket-img" src="" alt="Brosur Umroh" class="brochure-img">
+        </div>
+
+        <div class="row g-4 align-items-start">
+            
+            <!-- Kolom Kiri: Detail, Fitur & Info Pendaftaran -->
+            <div class="col-lg-7 col-xl-8">
+                
+                <!-- Deskripsi Paket -->
+                <div class="content-card">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <span class="badge bg-primary px-3 py-2 rounded-pill" id="badge-route">Rute</span>
+                        <span class="badge bg-warning text-dark px-3 py-2 rounded-pill"><i class="bi bi-star-fill"></i> Best Seller</span>
+                    </div>
+                    
+                    <h1 class="content-title" id="paket-title">Loading...</h1>
+                    <p id="paket-desc" style="color: var(--text-muted); line-height: 1.8; font-size: 1.05rem;">
+                        Memuat deskripsi paket...
+                    </p>
+                    
+                    <!-- Fitur Utama -->
+                    <div class="row row-cols-1 row-cols-md-2 g-3 mt-4" id="paket-features">
+                        <!-- Fitur akan di-generate oleh JavaScript -->
+                    </div>
+                </div>
+
+                <!-- PENGGANTI ITINERARY: Alur Pendaftaran -->
+                <div class="content-card">
+                    <h2 class="content-title mb-4">Alur Pendaftaran Mudah</h2>
+                    <div class="row g-3">
+                        <div class="col-6 col-md-3">
+                            <div class="step-card">
+                                <div class="step-number">1</div>
+                                <h6>Konsultasi</h6>
+                                <p>Hubungi admin via WhatsApp untuk pilih paket.</p>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="step-card">
+                                <div class="step-number">2</div>
+                                <h6>DP & Dokumen</h6>
+                                <p>Bayar uang muka & serahkan KTP/Paspor.</p>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="step-card">
+                                <div class="step-number">3</div>
+                                <h6>Pelunasan</h6>
+                                <p>Lakukan pelunasan & ikuti kegiatan manasik.</p>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="step-card">
+                                <div class="step-number">4</div>
+                                <h6>Berangkat</h6>
+                                <p>Fokus ibadah, semua keperluan kami urus.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PENGGANTI ITINERARY: Keunggulan Layanan -->
+                <div class="content-card">
+                    <h2 class="content-title mb-4">Mengapa Memilih Samira Travel?</h2>
+                    <ul class="list-unstyled guarantee-list">
+                        <li><i class="bi bi-shield-check"></i> Travel Umroh Resmi & Terdaftar di Kemenag RI.</li>
+                        <li><i class="bi bi-calendar-check-fill"></i> Jadwal keberangkatan pasti, tiket pesawat sudah dibooking di awal.</li>
+                        <li><i class="bi bi-building-check"></i> Kontrak langsung dengan Hotel di Makkah & Madinah (Pasti dapat kamar).</li>
+                        <li><i class="bi bi-person-heart"></i> Didampingi Tour Leader & Muthawif berpengalaman tersertifikasi BNSP.</li>
+                        <li><i class="bi bi-award-fill"></i> Peraih Rekor MURI & Guinness World Records.</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Kolom Kanan: Sidebar Sticky Harga & CTA -->
+            <div class="col-lg-5 col-xl-4">
+                <div class="sidebar-sticky">
+                    <div class="price-card">
+                        <span style="color: var(--text-muted); font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">Mulai Dari</span>
+                        <div class="price-tag" id="paket-price">Rp -</div>
+                        
+                        <div class="summary-list">
+                            <div class="summary-item">
+                                <span><i class="bi bi-clock-history me-1"></i> Durasi</span>
+                                <strong id="paket-duration">-</strong>
+                            </div>
+                            <div class="summary-item">
+                                <span><i class="bi bi-airplane me-1"></i> Maskapai</span>
+                                <strong id="paket-flight">Saudia / Setaraf</strong>
+                            </div>
+                            <div class="summary-item">
+                                <span><i class="bi bi-building me-1"></i> Akomodasi</span>
+                                <strong>Hotel Nyaman</strong>
+                            </div>
+                        </div>
+
+                        <h5 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 16px; color: var(--navy);">Paket Termasuk:</h5>
+                        <!-- Daftar "Termasuk" akan digenerate otomatis sesuai database brosur -->
+                        <ul class="list-check" id="paket-includes">
+                            <!-- Diisi oleh Javascript -->
+                        </ul>
+
+                        <a href="https://wa.me/6285810675809" class="btn-whatsapp w-100" target="_blank">
+                            <i class="bi bi-whatsapp"></i> Chat Admin Sekarang
+                        </a>
+                        <p class="text-center mt-3 mb-0" style="font-size: 0.85rem; color: #94a3b8;">
+                            <i class="bi bi-info-circle"></i> Tanya-tanya dulu gratis!
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Script Dynamic Content (Data Paket) -->
+    <script>
+        // =====================================================================
+        // TEMPLATE DEFAULT FASILITAS
+        // =====================================================================
+        const defaultFeatures = [
+            { icon: "bi-buildings-fill", title: "Akomodasi Hotel", desc: "Penginapan nyaman & strategis dekat area Masjid." },
+            { icon: "bi-passport", title: "Visa & Tiket", desc: "Proses visa resmi dan tiket pesawat PP sudah ditangani." },
+            { icon: "bi-headset", title: "Layanan 24/7", desc: "Tim pembimbing & muthawif siap mendampingi full." },
+            { icon: "bi-bus-front-fill", title: "Transportasi", desc: "Handling bandara dan transportasi bus nyaman full AC." }
+        ];
+
+        // =====================================================================
+        // DATABASE PAKET (Sesuai Brosur, TANPA ITINERARY)
+        // =====================================================================
+        const dataPaket = {
+            'batam': {
+                title: "Umroh Batam-Jeddah",
+                image: "assets/img/Umroh-batam.jpg",
+                desc: "Perjalanan spiritual yang penuh khidmat dari keberangkatan Batam. Waktu yang berkualitas untuk beri'tikaf dan beribadah di Tanah Suci.",
+                price: "Rp 35 Juta",
+                duration: "13 Hari",
+                route: "Batam - Jeddah",
+                flight: "Batik Air / Saudia / Lion Air",
+                includes: [
+                    "Durasi 9 Hari",
+                    "Hotel Bintang 3-5",
+                    "Visa Umroh",
+                    "Makan 3x Sehari",
+                    "Handling Bandara"
+                ]
+            },
+            'jakarta': {
+                title: "Umroh Jakarta-Jeddah",
+                image: "assets/img/Umroh-Jakarta.jpeg",
+                desc: "Paket favorit! Rasakan pengalaman umroh yang tenang dan teratur bersama Samira Travel dari Jakarta dengan berbagai pilihan durasi.",
+                price: "Rp 35 Juta",
+                duration: "9, 10, 12 Hari",
+                route: "Jakarta - Jeddah",
+                flight: "Saudia Airlines / Garuda",
+                includes: [
+                    "Durasi 9, 10, 12 Hari",
+                    "Hotel Bintang 3-5",
+                    "Visa Umroh",
+                    "Makan 3x Sehari",
+                    "Handling Bandara"
+                ]
+            },
+            'surabaya': {
+                title: "Umroh Surabaya-Jeddah",
+                image: "assets/img/Umroh-Surabaya.png",
+                desc: "Paket umroh keberangkatan Surabaya. Nikmati penerbangan yang nyaman, fasilitas hotel yang strategis, dan pendampingan muthawif berpengalaman.",
+                price: "Rp 38 Juta",
+                duration: "12, 13, 16 Hari",
+                route: "Surabaya - Jeddah",
+                flight: "Lion Air / Garuda",
+                includes: [
+                    "Durasi 12, 13, 16 Hari",
+                    "Hotel Bintang 3-5",
+                    "Visa Umroh",
+                    "Makan 3x Sehari",
+                    "Handling Bandara"
+                ]
+            },
+            'aceh': {
+                title: "Umroh Aceh-Jeddah",
+                image: "assets/img/Aceh Agustus 2026.jpg",
+                desc: "Perjalanan suci dari Serambi Mekkah. Paket eksklusif keberangkatan Aceh dengan fasilitas hotel berbintang.",
+                price: "Rp 36 Juta",
+                duration: "13 Hari",
+                route: "Aceh - Jeddah",
+                flight: "Garuda Indonesia / Lion Air / Batik Air",
+                includes: [
+                    "Durasi 13 Hari",
+                    "Hotel Bintang 3-5",
+                    "Visa Umroh",
+                    "Makan 3x Sehari",
+                    "Handling Bandara"
+                ]
+            },
+            'surabaya-sept': {
+                title: "Umroh Surabaya (Sept)",
+                image: "assets/img/Surabaya 5 September.jpeg",
+                desc: "Rencanakan ibadah Anda di awal bulan September. Keberangkatan dari Surabaya dengan fasilitas lengkap dan handling bandara yang profesional.",
+                price: "Rp 38 Juta",
+                duration: "12 Hari",
+                route: "Surabaya - Jeddah",
+                flight: "Saudia Airlines / Lion Air",
+                includes: [
+                    "Durasi 12 Hari",
+                    "Hotel Bintang 3-5",
+                    "Visa Umroh",
+                    "Makan 3x Sehari",
+                    "Handling Bandara"
+                ]
+            },
+            'medan': {
+                title: "Umroh Medan-Jeddah",
+                image: "assets/img/Umroh-Medan.jpg",
+                desc: "Paket umroh khusus keberangkatan dari Bandara Kualanamu Medan. Dengan fasilitas lengkap, perlengkapan eksklusif, dan bimbingan ibadah yang tertata rapi.",
+                price: "Rp 35 Juta",
+                duration: "13 Hari",
+                route: "Medan - Jeddah",
+                flight: "Lion Air / Batik Air",
+                includes: [
+                    "Durasi 13 Hari",
+                    "Hotel Bintang 3-5",
+                    "Visa Umroh",
+                    "Makan 3x Sehari",
+                    "Handling Bandara"
+                ]
+            },
+            'jakarta-safara': {
+                title: "Umroh VIP Safara",
+                image: "assets/img/Jakarta-Safara.jpeg",
+                desc: "Paket VIP & VVIP dengan kualitas premium. Program eksklusif dari Jakarta, dirancang khusus untuk kenyamanan ekstra, jadwal efisien, dan fasilitas kelas atas.",
+                price: "Rp 35 Juta",
+                duration: "9 Hari",
+                route: "Jakarta - Jeddah",
+                flight: "Saudia Airlines",
+                includes: [
+                    "Durasi 9 Hari",
+                    "Hotel Bintang 5",
+                    "Visa Umroh",
+                    "Makan 3x Sehari",
+                    "VIP Lounge Bandara"
+                ],
+                // Fitur kotak di tengah khusus Safara
+                features: [
+                    { icon: "bi-star-fill", title: "Hotel Bintang 5", desc: "Akomodasi premium persis di pelataran Masjidil Haram." },
+                    { icon: "bi-cup-hot-fill", title: "VIP Lounge", desc: "Akses Executive Lounge eksklusif saat di Bandara." },
+                    { icon: "bi-passport", title: "Visa & Tiket", desc: "Proses visa resmi dan tiket pesawat PP diurus penuh." },
+                    { icon: "bi-headset", title: "Layanan Eksklusif", desc: "Pendampingan muthawif VIP yang fokus melayani jamaah." }
+                ]
+            },
+            'padang': {
+                title: "Umroh - Padang",
+                image: "assets/img/Umroh-Padang.jpg", 
+                desc: "Paket umroh khusus keberangkatan dari Bandara Padang. Dengan fasilitas lengkap, perlengkapan eksklusif, dan fasilitas kereta cepat Haramain.",
+                price: "Rp 35 Juta",
+                duration: "12 Hari",
+                route: "Padang - Jeddah",
+                flight: "Lion Air / Batik Air",
+                includes: [
+                    "Durasi 12 Hari",
+                    "Hotel Bintang 3-5",
+                    "Visa Umroh",
+                    "Makan 3x Sehari",
+                    "Kereta Cepat"
+                ]
+            },
+            'palembang': {
+                title: "Umroh - Palembang",
+                image: "assets/img/Umroh-Palembang.jpg", 
+                desc: "Paket umroh eksklusif keberangkatan dari Bandara Palembang. Menghadirkan pelayanan premium dengan fasilitas kereta cepat dan hotel bintang 5.",
+                price: "Rp 35 Juta",
+                duration: "9 Hari",
+                route: "Palembang - Jeddah",
+                flight: "Lion Air / Batik Air",
+                includes: [
+                    "Durasi 9 Hari",
+                    "Hotel Bintang 5",
+                    "Visa Umroh",
+                    "Makan 3x Sehari",
+                    "Kereta Cepat"
+                ]
+            }
+        };
+
+        // =====================================================================
+        // FUNGSI RENDER OTOMATIS KE HTML
+        // =====================================================================
+        const urlParams = new URLSearchParams(window.location.search);
+        let paketId = urlParams.get('id');
+
+        const paket = dataPaket[paketId];
+
+        if (paket) {
+            // Render Teks Dasar
+            document.getElementById('paket-title').textContent = paket.title;
+            document.getElementById('paket-img').src = paket.image;
+            document.getElementById('paket-desc').textContent = paket.desc;
+            document.getElementById('paket-price').textContent = paket.price;
+            document.getElementById('paket-duration').textContent = paket.duration;
+            document.getElementById('paket-flight').textContent = paket.flight || "Sesuai Jadwal";
+            
+            // Badge Rute Khusus
+            document.getElementById('badge-route').innerHTML = `<i class="bi bi-geo-alt-fill"></i> ${paket.route}`;
+
+            // Render Kotak Fitur
+            const activeFeatures = paket.features || defaultFeatures;
+            const featuresContainer = document.getElementById('paket-features');
+            let featuresHTML = '';
+            activeFeatures.forEach(feat => {
+                featuresHTML += `
+                    <div class="col">
+                        <div class="feature-box">
+                            <div class="feature-icon"><i class="bi ${feat.icon}"></i></div>
+                            <div class="feature-text">
+                                <h5>${feat.title}</h5>
+                                <p>${feat.desc}</p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+            featuresContainer.innerHTML = featuresHTML;
+
+            // Render Daftar Termasuk
+            const includesContainer = document.getElementById('paket-includes');
+            let includesHTML = '';
+            if (paket.includes && paket.includes.length > 0) {
+                paket.includes.forEach(item => {
+                    includesHTML += `<li>${item}</li>`;
+                });
+            }
+            includesContainer.innerHTML = includesHTML;
+
+        } else {
+            // Jika ID salah atau tidak ada
+            document.getElementById('paket-title').textContent = "Paket Tidak Ditemukan";
+            document.getElementById('paket-desc').textContent = "Mohon maaf, detail paket yang Anda cari tidak tersedia atau link salah. Silakan kembali ke halaman sebelumnya.";
+            document.querySelector('.brochure-showcase').style.display = 'none';
+            document.getElementById('paket-features').style.display = 'none';
+        }
+    </script>
+</body>
+
+</html>

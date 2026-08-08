@@ -1,0 +1,379 @@
+
+body{
+    scroll-behavior:smooth;
+    padding-top:90px;
+    overflow-x:hidden;
+    font-family:'Segoe UI', sans-serif;
+}
+
+section{
+    overflow:hidden;
+}
+
+h1,h2,h3{
+    font-weight:700;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:9999;
+    background:#fff !important;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+    min-height:90px;
+}
+
+.navbar-brand{
+    font-size:26px;
+    font-weight:700;
+}
+
+.navbar-nav .nav-link{
+    font-size:16px;
+    font-weight:500;
+    margin:0 10px;
+}
+
+.btn-primary{
+    font-size:16px;
+    padding:12px 25px;
+    border-radius:10px;
+}
+
+/* =========================
+   HERO BANNER
+========================= */
+.hero-banner{
+    position:relative;
+    width:100%;
+    height:85vh;
+    overflow:hidden;
+}
+
+.banner-img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.banner-overlay{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.45);
+}
+
+.hero-content-banner{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    z-index:2;
+    width:80%;
+    text-align:center;
+    color:#fff;
+}
+
+.hero-content-banner h1{
+    font-size:64px;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.hero-content-banner p{
+    font-size:20px;
+    line-height:1.8;
+    max-width:850px;
+    margin:auto;
+}
+
+.hero-content-banner .btn{
+    margin-top:20px;
+    padding:14px 35px;
+    border-radius:10px;
+    font-weight:600;
+}
+
+/* =========================
+   PROFILE SECTION
+========================= */
+.profile-section{
+    background:#ffffff;
+}
+
+.profile-img{
+    width:300px;
+    height:300px;
+    object-fit:cover;
+    border-radius:50%;
+    border:6px solid #0d6efd;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.profile-desc{
+    font-size:17px;
+    line-height:1.9;
+    color:#64748b;
+}
+
+@media(max-width:768px){
+
+    .profile-img{
+        width:220px;
+        height:220px;
+    }
+
+    .profile-section{
+        text-align:center;
+    }
+}
+
+/* =========================
+   CARD
+========================= */
+.card{
+    border:none;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* =========================
+   VIDEO SECTION
+========================= */
+.video-section {
+    background: #f8f9fa;
+}
+
+/* --- ANIMASI MELAYANG OTOMATIS --- */
+@keyframes floatVideo {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-12px); box-shadow: 0 25px 50px rgba(0,0,0,.2); }
+    100% { transform: translateY(0px); }
+}
+
+.video-wrapper {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,.15);
+    /* Animasi ini akan jalan terus di HP maupun Laptop */
+    animation: floatVideo 4s ease-in-out infinite;
+    transition: all 0.4s ease;
+}
+
+/* Hentikan efek melayang dan sedikit zoom saat disentuh/kursor diarahkan */
+.video-wrapper:hover {
+    animation-play-state: paused; 
+    transform: translateY(-12px);
+    box-shadow: 0 25px 50px rgba(0,0,0,.25);
+}
+
+.video-wrapper video, 
+.video-wrapper img,
+.video-wrapper a {
+    width: 100%;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.video-wrapper:hover img {
+    transform: scale(1.05); /* Gambar membesar 5% secara halus saat disentuh */
+}
+/* ---------------------------- */
+
+.video-text {
+    padding-left: 40px;
+}
+
+.video-text h2 {
+    font-size: 42px;
+    line-height: 1.4;
+    color: #0f172a;
+}
+
+.video-text p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+.video-text ul li {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+/* =========================
+   TABLET
+========================= */
+@media (max-width:992px){
+
+    body{
+        padding-top:80px;
+    }
+
+    .navbar-brand{
+        font-size:20px;
+    }
+
+    .navbar-nav{
+        text-align:center;
+        margin-top:15px;
+    }
+
+    .navbar-nav .nav-link{
+        margin:8px 0;
+    }
+
+    .d-flex{
+        justify-content:center;
+        margin-top:15px;
+    }
+
+    .hero-banner{
+        height:70vh;
+    }
+
+    .hero-content-banner{
+        width:90%;
+    }
+
+    .hero-content-banner h1{
+        font-size:42px;
+    }
+
+    .hero-content-banner p{
+        font-size:17px;
+    }
+
+    .video-text{
+        padding-left:0;
+        text-align:center;
+        margin-top:30px;
+    }
+
+    .video-text h2{
+        font-size:32px;
+    }
+
+    .video-text p{
+        font-size:16px;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width:576px){
+
+    body{
+        padding-top:75px;
+    }
+
+    .navbar{
+        min-height:75px;
+    }
+
+    .navbar-brand{
+        font-size:18px;
+    }
+
+    .btn-primary{
+        font-size:14px;
+        padding:10px 18px;
+    }
+
+    .hero-banner{
+        height:60vh;
+    }
+
+    .hero-content-banner{
+        width:95%;
+    }
+
+    .hero-content-banner h1{
+        font-size:28px;
+    }
+
+    .hero-content-banner p{
+        font-size:14px;
+        line-height:1.6;
+    }
+
+    .hero-content-banner .btn{
+        width:100%;
+        margin-bottom:10px;
+    }
+
+    .video-text h2{
+        font-size:24px;
+    }
+
+    .video-text p{
+        font-size:15px;
+    }
+
+    .video-text ul li{
+        font-size:15px;
+    }
+
+    .card{
+        margin-bottom:20px;
+    }
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer-section{
+    background:#0f172a;
+    color:#ffffff;
+    padding:70px 0 30px;
+}
+
+.footer-title{
+    font-size:28px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.footer-subtitle{
+    font-size:20px;
+    margin-bottom:20px;
+    font-weight:600;
+}
+
+.footer-section p{
+    color:#cbd5e1;
+    line-height:1.8;
+}
+
+.footer-section ul li{
+    margin-bottom:10px;
+}
+
+.footer-section ul li a{
+    color:#cbd5e1;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.footer-section ul li a:hover{
+    color:#ffffff;
+    padding-left:5px;
+}
+
+.footer-section hr{
+    border-color:rgba(255,255,255,.15);
+    margin:30px 0;
+}
+
